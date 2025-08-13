@@ -1,0 +1,22 @@
+h1{
+    color:red;
+    text-align: center;
+    text-decoration: underline;
+    background-color: white;
+}
+p{
+    color:blueviolet;
+    text-indent: 55px;
+    line-height:20px;
+    background-color:yellow ;
+    border:thin solid blue;
+}
+div{
+    color :green;
+    font-weight:bold ;
+}
+span{
+    color:blue;
+    font-style: italic;
+    font-family: 'Times New Roman';
+}

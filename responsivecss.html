@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>responsivecss</title>
+    <style>
+    body{
+        background-color:blueviolet;
+    }
+   .mainmemu{
+    background-color: white;
+    color:black;
+   }
+    .mainmenu{
+        width:100%;
+        height:100px;
+        position:fixed;
+        background-color:white;
+        top: 0px;
+        left:0px;
+        font-size: 22px;
+        font-weight: bold;
+      
+    }
+    .mainmenu > div
+    {
+        position:relative;
+        float:left;
+        left:33%;
+        top:10px;
+        margin:20px;
+        border-right: solid 1px red;
+        padding:10px;
+        padding-right: 35px;
+        font-family: 'Times New Roman';
+    }
+    .mainmenu>div:last-child
+    {
+border-right: 0px solid;
+    }
+    .mainmenu > div:hover{
+        background-color: black;
+        color: white;
+    }
+   @media only screen  and {max-width:800px){
+    body{
+        background-color:blue;
+    }
+   }
+     .mainmenu{
+        height:300px;
+     }
+     .mainmenu > div{
+        left:5%;
+        position:relative;
+        float:none;
+        padding-bottom: 10px;
+        border-bottom: 2px solid green;
+        border-right: none;
+        width:70%;
+     }
+    
+   }
+
+    </style>
+</head>
+<body>   <div class="mainmenu">HOME</div>
+   <div class="mainmenu">PROFILE</div>
+   <div class="mainmenu">LOGIN</div>
+   <div class="mainmenu">SETTINGS</div>
+   
